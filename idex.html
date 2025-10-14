@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Lemon - Rezervatsiya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Little Lemon - Rezervatsiya</h1>
+
+    <!-- Form for booking -->
+    <form id="bookingForm">
+      <label for="name">Ismingiz:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="date">Sana:</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Vaqt:</label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="guests">Mehmonlar soni:</label>
+      <input type="number" id="guests" name="guests" min="1" required>
+
+      <label for="occasion">Holat (ixtiyoriy):</label>
+      <select id="occasion" name="occasion">
+        <option value="">Tanlang</option>
+        <option value="Tug'ilgan kun">Tug'ilgan kun</option>
+        <option value="Yubiley">Yubiley</option>
+        <option value="Boshqa">Boshqa</option>
+      </select>
+
+      <label for="notes">Qo'shimcha ma'lumot (ixtiyoriy):</label>
+      <textarea id="notes" name="notes" rows="3"></textarea>
+
+      <button type="submit">Bron qilish</button>
+    </form>
+
+    <div id="formMessages" class="error"></div>
+
+    <!-- Saved bookings list -->
+    <div class="booking-list" id="bookingList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
